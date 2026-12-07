@@ -250,5 +250,23 @@
     "leads_count": 0,
     "leads_cost": 0.0,
     "conversion_rate": 0.0
+  },
+  {
+    "month": "2026-11",
+    "year": 2026,
+    "month_num": 11,
+    "date_start": "2026-11-01",
+    "date_stop": "2026-11-30",
+    "spend": 6302.18,
+    "link_clicks": 5790,
+    "cpc": 1.088,
+    "ctr": 1.591,
+    "impressions": 363925,
+    "cpm": 17.32,
+    "primary_count": 0,
+    "primary_cost": 0.0,
+    "leads_count": 368,
+    "leads_cost": 17.13,
+    "conversion_rate": 0.0
   }
 ]
