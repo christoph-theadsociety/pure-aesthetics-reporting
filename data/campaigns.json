@@ -4060,11 +4060,11 @@
       "cpm": 20.25,
       "campaign_id": "120250382267120032",
       "campaign_name": "Bauchdeckenstraffung_Florian_Troendlin",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 2,
+      "primary_cost": 253.73,
       "leads_count": 51,
       "leads_cost": 9.95,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.522
     },
     {
       "week": "KW48",
@@ -4079,11 +4079,11 @@
       "cpm": 14.94,
       "campaign_id": "120250186151080032",
       "campaign_name": "Brust_Marco",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 6,
+      "primary_cost": 194.86,
       "leads_count": 84,
       "leads_cost": 13.92,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.501
     },
     {
       "week": "KW48",
@@ -4117,11 +4117,11 @@
       "cpm": 15.78,
       "campaign_id": "120250382267120032",
       "campaign_name": "Bauchdeckenstraffung_Florian_Troendlin",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 2,
+      "primary_cost": 284.75,
       "leads_count": 41,
       "leads_cost": 13.89,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.42
     },
     {
       "week": "KW49",
@@ -4155,11 +4155,11 @@
       "cpm": 14.2,
       "campaign_id": "120250186151080032",
       "campaign_name": "Brust_Marco",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 4,
+      "primary_cost": 238.07,
       "leads_count": 57,
       "leads_cost": 16.71,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.367
     },
     {
       "week": "KW49",
@@ -5235,11 +5235,11 @@
       "cpm": 19.92,
       "campaign_id": "120250382267120032",
       "campaign_name": "Bauchdeckenstraffung_Florian_Troendlin",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 3,
+      "primary_cost": 320.5,
       "leads_count": 82,
       "leads_cost": 11.73,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.388
     },
     {
       "month": "2026-11",
@@ -5255,11 +5255,11 @@
       "cpm": 14.63,
       "campaign_id": "120250186151080032",
       "campaign_name": "Brust_Marco",
-      "primary_count": 0,
-      "primary_cost": 0.0,
+      "primary_count": 7,
+      "primary_cost": 511.8,
       "leads_count": 286,
       "leads_cost": 12.53,
-      "conversion_rate": 0.0
+      "conversion_rate": 0.173
     },
     {
       "month": "2026-11",
