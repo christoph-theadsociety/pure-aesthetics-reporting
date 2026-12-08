@@ -263,10 +263,10 @@
     "ctr": 1.591,
     "impressions": 363925,
     "cpm": 17.32,
-    "primary_count": 0,
-    "primary_cost": 0.0,
+    "primary_count": 10,
+    "primary_cost": 630.22,
     "leads_count": 368,
     "leads_cost": 17.13,
-    "conversion_rate": 0.0
+    "conversion_rate": 0.173
   }
 ]
