@@ -843,11 +843,11 @@
     "ctr": 3.962,
     "impressions": 37406,
     "cpm": 11.6,
-    "primary_count": 4,
-    "primary_cost": 108.49,
+    "primary_count": 3,
+    "primary_cost": 144.65,
     "leads_count": 79,
     "leads_cost": 5.49,
-    "conversion_rate": 0.27
+    "conversion_rate": 0.202
   },
   {
     "week": "KW35",
@@ -860,11 +860,11 @@
     "ctr": 4.035,
     "impressions": 30658,
     "cpm": 13.26,
-    "primary_count": 4,
-    "primary_cost": 101.66,
+    "primary_count": 1,
+    "primary_cost": 406.65,
     "leads_count": 108,
     "leads_cost": 3.77,
-    "conversion_rate": 0.323
+    "conversion_rate": 0.081
   },
   {
     "week": "KW36",
@@ -877,11 +877,11 @@
     "ctr": 3.348,
     "impressions": 31303,
     "cpm": 13.72,
-    "primary_count": 5,
-    "primary_cost": 85.89,
+    "primary_count": 1,
+    "primary_cost": 429.43,
     "leads_count": 77,
     "leads_cost": 5.58,
-    "conversion_rate": 0.477
+    "conversion_rate": 0.095
   },
   {
     "week": "KW37",
@@ -894,11 +894,11 @@
     "ctr": 4.009,
     "impressions": 33921,
     "cpm": 13.65,
-    "primary_count": 13,
-    "primary_cost": 35.61,
+    "primary_count": 0,
+    "primary_cost": 0.0,
     "leads_count": 68,
     "leads_cost": 6.81,
-    "conversion_rate": 0.956
+    "conversion_rate": 0.0
   },
   {
     "week": "KW38",
@@ -911,11 +911,11 @@
     "ctr": 6.294,
     "impressions": 49063,
     "cpm": 11.72,
-    "primary_count": 8,
-    "primary_cost": 71.87,
+    "primary_count": 3,
+    "primary_cost": 191.66,
     "leads_count": 99,
     "leads_cost": 5.81,
-    "conversion_rate": 0.259
+    "conversion_rate": 0.097
   },
   {
     "week": "KW39",
@@ -928,11 +928,11 @@
     "ctr": 5.31,
     "impressions": 46575,
     "cpm": 12.64,
-    "primary_count": 4,
-    "primary_cost": 147.14,
+    "primary_count": 5,
+    "primary_cost": 117.71,
     "leads_count": 107,
     "leads_cost": 5.5,
-    "conversion_rate": 0.162
+    "conversion_rate": 0.202
   },
   {
     "week": "KW40",
@@ -1081,27 +1081,27 @@
     "ctr": 1.558,
     "impressions": 117680,
     "cpm": 18.96,
-    "primary_count": 0,
-    "primary_cost": 0.0,
+    "primary_count": 8,
+    "primary_cost": 278.88,
     "leads_count": 135,
     "leads_cost": 16.53,
-    "conversion_rate": 0.0
+    "conversion_rate": 0.436
   },
   {
     "week": "KW49",
     "iso_year": 2026,
     "date_start": "2026-11-30",
     "date_stop": "2026-12-06",
-    "spend": 2628.43,
+    "spend": 2628.61,
     "link_clicks": 2459,
     "cpc": 1.069,
-    "ctr": 1.711,
-    "impressions": 143755,
+    "ctr": 1.71,
+    "impressions": 143768,
     "cpm": 18.28,
-    "primary_count": 0,
-    "primary_cost": 0.0,
+    "primary_count": 6,
+    "primary_cost": 438.1,
     "leads_count": 107,
-    "leads_cost": 24.56,
-    "conversion_rate": 0.0
+    "leads_cost": 24.57,
+    "conversion_rate": 0.244
   }
 ]
