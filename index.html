@@ -307,14 +307,14 @@
 
   var METRICS = [
     { id:"spend", label:"Spend", key:"spend", fmt:"cur0", better:"up" },
-    { id:"primaryCount", label:"Termine", key:"primary_count", fmt:"int", better:"up" },
-    { id:"primaryCost", label:"Kosten pro Termin", key:"primary_cost", fmt:"cur2", better:"down" },
-    { id:"leadsCount", label:"Leads", key:"leads_count", fmt:"int", better:"up" },
+    { id:"primaryCount", label:"Vereinbarte Termine", key:"primary_count", fmt:"int", better:"up" },
+    { id:"primaryCost", label:"Kosten pro vereinbartem Termin", key:"primary_cost", fmt:"cur2", better:"down" },
+    { id:"leadsCount", label:"Leads (Termin-Klick + Formular)", key:"leads_count", fmt:"int", better:"up" },
     { id:"leadsCost", label:"Kosten pro Lead", key:"leads_cost", fmt:"cur2", better:"down" },
     { id:"linkClicks", label:"Link-Klicks", key:"link_clicks", fmt:"int", better:"up" },
     { id:"cpc", label:"CPC", key:"cpc", fmt:"cur2", better:"down" },
     { id:"ctr", label:"CTR", key:"ctr", fmt:"pct1", better:"up" },
-    { id:"cvr", label:"Conversion Rate", key:"conversion_rate", fmt:"pct1", better:"up" },
+    { id:"cvr", label:"Terminrate (Termine / Link-Klicks)", key:"conversion_rate", fmt:"pct1", better:"up" },
     { id:"impressions", label:"Impressionen", key:"impressions", fmt:"int", better:"up" },
     { id:"cpm", label:"CPM", key:"cpm", fmt:"cur2", better:"down" },
   ];
@@ -520,7 +520,7 @@
       : "Live";
     var label = ATTRIBUTION_LABELS[attribution] || "Metas Standard-Attribution";
     document.getElementById("attributionNote").textContent =
-      "Käufe und Umsatz basieren auf " + label + ".";
+      "Vereinbarte Termine und Leads basieren auf " + label + ".";
   }
 
   // ---- ISO week helpers ----
