@@ -1096,12 +1096,29 @@
     "link_clicks": 2459,
     "cpc": 1.069,
     "ctr": 1.71,
-    "impressions": 143768,
+    "impressions": 143769,
     "cpm": 18.28,
     "primary_count": 6,
     "primary_cost": 438.1,
     "leads_count": 107,
     "leads_cost": 24.57,
     "conversion_rate": 0.244
+  },
+  {
+    "week": "KW50",
+    "iso_year": 2026,
+    "date_start": "2026-12-07",
+    "date_stop": "2026-12-13",
+    "spend": 2041.11,
+    "link_clicks": 1628,
+    "cpc": 1.254,
+    "ctr": 1.422,
+    "impressions": 114484,
+    "cpm": 17.83,
+    "primary_count": 0,
+    "primary_cost": 0.0,
+    "leads_count": 44,
+    "leads_cost": 46.39,
+    "conversion_rate": 0.0
   }
 ]
