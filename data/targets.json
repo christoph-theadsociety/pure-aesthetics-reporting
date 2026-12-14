@@ -1,0 +1,47 @@
+{
+  "ziel_cac": 16,
+  "ziel_roas": null,
+  "kennzahl": "",
+  "einheit": "Lead",
+  "einheit_plural": "Leads",
+  "ziele": {
+    "leadsCost": {
+      "v": 16,
+      "better": "down",
+      "fmt": "cur0"
+    },
+    "leadsLpCost": {
+      "v": 16,
+      "better": "down",
+      "fmt": "cur0"
+    },
+    "leadsFormCost": {
+      "v": 16,
+      "better": "down",
+      "fmt": "cur0"
+    },
+    "primaryCost": {
+      "v": 125,
+      "better": "down",
+      "fmt": "cur0"
+    }
+  },
+  "funnel": [
+    {
+      "l": "Link-Klicks",
+      "k": "link_clicks"
+    },
+    {
+      "l": "Seitenaufrufe",
+      "k": "landing_page_views"
+    },
+    {
+      "l": "Leads (Seite)",
+      "k": "leads_lp_count"
+    },
+    {
+      "l": "Termine",
+      "k": "primary_count"
+    }
+  ]
+}
