@@ -245,10 +245,15 @@
     "ctr": 2.222,
     "impressions": 173724,
     "cpm": 15.48,
+    "landing_page_views": 24,
     "primary_count": 0,
     "primary_cost": 0.0,
     "leads_count": 0,
     "leads_cost": 0.0,
+    "leads_lp_count": 0,
+    "leads_lp_cost": 0.0,
+    "leads_form_count": 0,
+    "leads_form_cost": 0.0,
     "conversion_rate": 0.0
   },
   {
@@ -263,10 +268,15 @@
     "ctr": 1.591,
     "impressions": 363925,
     "cpm": 17.32,
+    "landing_page_views": 4747,
     "primary_count": 10,
     "primary_cost": 630.22,
     "leads_count": 368,
     "leads_cost": 17.13,
+    "leads_lp_count": 346,
+    "leads_lp_cost": 18.21,
+    "leads_form_count": 22,
+    "leads_form_cost": 286.46,
     "conversion_rate": 0.173
   }
 ]
