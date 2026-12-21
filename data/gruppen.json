@@ -5,16 +5,16 @@
     "Format": [
       {
         "name": "Bild",
-        "spend": 87.06,
+        "spend": 87.21,
         "purchases": 7,
         "revenue": 0.0,
         "anzeigen": 5,
-        "cpa": 12.44,
+        "cpa": 12.46,
         "roas": 0.0
       },
       {
         "name": "Video",
-        "spend": 62.55,
+        "spend": 62.56,
         "purchases": 5,
         "revenue": 0.0,
         "anzeigen": 1,
@@ -25,7 +25,7 @@
     "Machart": [
       {
         "name": "Problem Solution",
-        "spend": 65.2,
+        "spend": 65.21,
         "purchases": 6,
         "revenue": 0.0,
         "anzeigen": 2,
@@ -34,11 +34,11 @@
       },
       {
         "name": "Bold Claim",
-        "spend": 74.0,
+        "spend": 74.15,
         "purchases": 6,
         "revenue": 0.0,
         "anzeigen": 2,
-        "cpa": 12.33,
+        "cpa": 12.36,
         "roas": 0.0
       },
       {
@@ -54,20 +54,20 @@
     "Kaufgrund": [
       {
         "name": "Sicherheit",
-        "spend": 73.99,
+        "spend": 74.14,
         "purchases": 6,
         "revenue": 0.0,
         "anzeigen": 3,
-        "cpa": 12.33,
+        "cpa": 12.36,
         "roas": 0.0
       },
       {
         "name": "Natuerlich",
-        "spend": 75.62,
+        "spend": 75.63,
         "purchases": 6,
         "revenue": 0.0,
         "anzeigen": 3,
-        "cpa": 12.6,
+        "cpa": 12.61,
         "roas": 0.0
       }
     ]
