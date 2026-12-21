@@ -3,10 +3,10 @@
   "von": "2026-12-14",
   "bis": "2026-12-20",
   "durchschnitt": {
-    "ctr": 1.42,
+    "ctr": 1.43,
     "atc_rate": 0.0,
-    "hook_rate": 17.98,
-    "hold_rate": 26.19
+    "hook_rate": 17.99,
+    "hold_rate": 26.2
   },
   "ads": [
     {
@@ -16,16 +16,16 @@
       "ueberschrift": "Pure Aesthetics Köln",
       "bild": "data/media/120250777140350032.jpg",
       "video": "data/media/120250777140350032.mp4",
-      "spend": 143.38,
+      "spend": 143.44,
       "anteil": 9.3,
       "purchases": 31,
       "revenue": 0.0,
       "roas": 0.0,
       "cpa": 4.63,
-      "ctr": 1.618,
+      "ctr": 1.629,
       "atc_rate": 0.0,
-      "hook_rate": 20.37,
-      "hold_rate": 40.21
+      "hook_rate": 20.39,
+      "hold_rate": 40.22
     },
     {
       "ad_id": "120250777142340032",
@@ -88,7 +88,7 @@
       "ueberschrift": "Natürliche Brustvergrößerung in Köln",
       "bild": "data/media/120250805965540032.jpg",
       "video": null,
-      "spend": 62.55,
+      "spend": 62.56,
       "anteil": 4.1,
       "purchases": 5,
       "revenue": 0.0,
@@ -96,7 +96,7 @@
       "cpa": 12.51,
       "ctr": 1.137,
       "atc_rate": 0.0,
-      "hook_rate": 14.7,
+      "hook_rate": 14.69,
       "hold_rate": 36.42
     },
     {
@@ -142,7 +142,7 @@
       "ueberschrift": "Pure Aesthetics Köln",
       "bild": "data/media/120250206274470032.jpg",
       "video": null,
-      "spend": 235.22,
+      "spend": 235.32,
       "anteil": 15.3,
       "purchases": 0,
       "revenue": 0.0,
