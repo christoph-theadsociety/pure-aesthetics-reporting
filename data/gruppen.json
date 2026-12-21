@@ -1,9 +1,75 @@
 {
-  "von": "2026-11-16",
-  "bis": "2026-12-13",
+  "von": "2026-11-23",
+  "bis": "2026-12-20",
   "gruppen": {
-    "Format": [],
-    "Machart": [],
-    "Kaufgrund": []
+    "Format": [
+      {
+        "name": "Bild",
+        "spend": 87.06,
+        "purchases": 7,
+        "revenue": 0.0,
+        "anzeigen": 5,
+        "cpa": 12.44,
+        "roas": 0.0
+      },
+      {
+        "name": "Video",
+        "spend": 62.55,
+        "purchases": 5,
+        "revenue": 0.0,
+        "anzeigen": 1,
+        "cpa": 12.51,
+        "roas": 0.0
+      }
+    ],
+    "Machart": [
+      {
+        "name": "Problem Solution",
+        "spend": 65.2,
+        "purchases": 6,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": 10.87,
+        "roas": 0.0
+      },
+      {
+        "name": "Bold Claim",
+        "spend": 74.0,
+        "purchases": 6,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": 12.33,
+        "roas": 0.0
+      },
+      {
+        "name": "USP",
+        "spend": 10.41,
+        "purchases": 0,
+        "revenue": 0.0,
+        "anzeigen": 2,
+        "cpa": null,
+        "roas": 0.0
+      }
+    ],
+    "Kaufgrund": [
+      {
+        "name": "Sicherheit",
+        "spend": 73.99,
+        "purchases": 6,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": 12.33,
+        "roas": 0.0
+      },
+      {
+        "name": "Natuerlich",
+        "spend": 75.62,
+        "purchases": 6,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": 12.6,
+        "roas": 0.0
+      }
+    ]
   }
 }
