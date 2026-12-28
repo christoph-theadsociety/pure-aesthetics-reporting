@@ -5,7 +5,7 @@
     "Format": [
       {
         "name": "Video",
-        "spend": 723.97,
+        "spend": 724.03,
         "purchases": 68,
         "revenue": 0.0,
         "anzeigen": 17,
@@ -14,27 +14,27 @@
       },
       {
         "name": "Bild",
-        "spend": 1010.83,
+        "spend": 1011.09,
         "purchases": 84,
         "revenue": 0.0,
         "anzeigen": 23,
-        "cpa": 12.03,
+        "cpa": 12.04,
         "roas": 0.0
       }
     ],
     "Machart": [
       {
         "name": "Bold Claim",
-        "spend": 360.89,
+        "spend": 361.13,
         "purchases": 41,
         "revenue": 0.0,
         "anzeigen": 9,
-        "cpa": 8.8,
+        "cpa": 8.81,
         "roas": 0.0
       },
       {
         "name": "Mix",
-        "spend": 1129.0,
+        "spend": 1129.08,
         "purchases": 96,
         "revenue": 0.0,
         "anzeigen": 18,
@@ -63,29 +63,29 @@
     "Kaufgrund": [
       {
         "name": "Ehrliche Antwort",
-        "spend": 113.4,
+        "spend": 113.6,
         "purchases": 19,
         "revenue": 0.0,
         "anzeigen": 3,
-        "cpa": 5.97,
+        "cpa": 5.98,
         "roas": 0.0
       },
       {
         "name": "Von Frau Zu Frau",
-        "spend": 117.44,
+        "spend": 117.48,
         "purchases": 13,
         "revenue": 0.0,
         "anzeigen": 3,
-        "cpa": 9.03,
+        "cpa": 9.04,
         "roas": 0.0
       },
       {
         "name": "Mix",
-        "spend": 428.48,
+        "spend": 428.54,
         "purchases": 43,
         "revenue": 0.0,
         "anzeigen": 14,
-        "cpa": 9.96,
+        "cpa": 9.97,
         "roas": 0.0
       },
       {
@@ -99,7 +99,7 @@
       },
       {
         "name": "Natuerlich",
-        "spend": 803.92,
+        "spend": 803.94,
         "purchases": 56,
         "revenue": 0.0,
         "anzeigen": 12,
