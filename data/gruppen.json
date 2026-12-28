@@ -1,73 +1,109 @@
 {
-  "von": "2026-11-23",
-  "bis": "2026-12-20",
+  "von": "2026-11-30",
+  "bis": "2026-12-27",
   "gruppen": {
     "Format": [
       {
-        "name": "Bild",
-        "spend": 87.21,
-        "purchases": 7,
+        "name": "Video",
+        "spend": 723.97,
+        "purchases": 68,
         "revenue": 0.0,
-        "anzeigen": 5,
-        "cpa": 12.46,
+        "anzeigen": 17,
+        "cpa": 10.65,
         "roas": 0.0
       },
       {
-        "name": "Video",
-        "spend": 62.56,
-        "purchases": 5,
+        "name": "Bild",
+        "spend": 1010.83,
+        "purchases": 84,
         "revenue": 0.0,
-        "anzeigen": 1,
-        "cpa": 12.51,
+        "anzeigen": 23,
+        "cpa": 12.03,
         "roas": 0.0
       }
     ],
     "Machart": [
       {
-        "name": "Problem Solution",
-        "spend": 65.21,
-        "purchases": 6,
+        "name": "Bold Claim",
+        "spend": 360.89,
+        "purchases": 41,
         "revenue": 0.0,
-        "anzeigen": 2,
-        "cpa": 10.87,
+        "anzeigen": 9,
+        "cpa": 8.8,
         "roas": 0.0
       },
       {
-        "name": "Bold Claim",
-        "spend": 74.15,
-        "purchases": 6,
+        "name": "Mix",
+        "spend": 1129.0,
+        "purchases": 96,
         "revenue": 0.0,
-        "anzeigen": 2,
-        "cpa": 12.36,
+        "anzeigen": 18,
+        "cpa": 11.76,
+        "roas": 0.0
+      },
+      {
+        "name": "Problem Solution",
+        "spend": 169.08,
+        "purchases": 12,
+        "revenue": 0.0,
+        "anzeigen": 8,
+        "cpa": 14.09,
         "roas": 0.0
       },
       {
         "name": "USP",
-        "spend": 10.41,
-        "purchases": 0,
+        "spend": 75.83,
+        "purchases": 3,
         "revenue": 0.0,
-        "anzeigen": 2,
-        "cpa": null,
+        "anzeigen": 5,
+        "cpa": 25.28,
         "roas": 0.0
       }
     ],
     "Kaufgrund": [
       {
-        "name": "Sicherheit",
-        "spend": 74.14,
-        "purchases": 6,
+        "name": "Ehrliche Antwort",
+        "spend": 113.4,
+        "purchases": 19,
         "revenue": 0.0,
         "anzeigen": 3,
-        "cpa": 12.36,
+        "cpa": 5.97,
+        "roas": 0.0
+      },
+      {
+        "name": "Von Frau Zu Frau",
+        "spend": 117.44,
+        "purchases": 13,
+        "revenue": 0.0,
+        "anzeigen": 3,
+        "cpa": 9.03,
+        "roas": 0.0
+      },
+      {
+        "name": "Mix",
+        "spend": 428.48,
+        "purchases": 43,
+        "revenue": 0.0,
+        "anzeigen": 14,
+        "cpa": 9.96,
+        "roas": 0.0
+      },
+      {
+        "name": "Sicherheit",
+        "spend": 271.56,
+        "purchases": 21,
+        "revenue": 0.0,
+        "anzeigen": 8,
+        "cpa": 12.93,
         "roas": 0.0
       },
       {
         "name": "Natuerlich",
-        "spend": 75.63,
-        "purchases": 6,
+        "spend": 803.92,
+        "purchases": 56,
         "revenue": 0.0,
-        "anzeigen": 3,
-        "cpa": 12.61,
+        "anzeigen": 12,
+        "cpa": 14.36,
         "roas": 0.0
       }
     ]
